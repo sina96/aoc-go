@@ -1,0 +1,30 @@
+# AoC Coach settings. Change them by typing ::set <key> <value> to your agent (or edit this file).
+[coach]
+language = "go"
+module = "aoc"
+harnesses = ["pi", "claude"]
+theme = "blueprint"            # terminal | blueprint | editorial (or your own .coach/theme.css)
+global_profile = false    # share profile + defaults via ~/.config/aoc-coach/
+tools = ""                    # your own tools if they differ from the pack (e.g. "pnpm + tsx", "maven")
+standards_source = ""         # optional external standards skill (e.g. spf13/go-skills "go"), used at strict
+
+[toggles]
+examples = false
+follow_up_questions = false
+visualize = "offer"           # offer | off | always
+post_solve_review = "offer"   # offer | off
+review_depth = "quick"        # quick | thorough
+language_tips = "occasional"  # occasional | off | always
+stuck_nudge = false
+tests = "offer"               # offer | off
+standards = "light"           # off | light | strict: language standards in reviews (your own: .coach/standards.md)
+
+[privacy]
+commit_journal = false
+commit_notes = false
+
+[fetch]
+user_agent = ""               # fetch.py is used only when you ask; set a contact here, e.g. "github.com/you/aoc-go"
+
+[layout]
+# Adopt mode: the coach maps where your days live, then sets mapped = true.

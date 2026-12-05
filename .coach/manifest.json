@@ -1,0 +1,18 @@
+{
+ "version": "0.1.2",
+ "language": "go",
+ "harnesses": [
+  "pi",
+  "claude"
+ ],
+ "source": "github:sina96/aoc-harness-base@main",
+ "install": "plugin",
+ "mode": "fresh",
+ "files": {
+  "AGENTS.md": "b4c74cb9f9552c3a3030e75b7b11c0089c5b1ae78e58516d79ddcb9b7ed62ee8",
+  ".coach/bin/coach.py": "ef96bea8d704bedfb491fe1a755b09dad5740ae1d34155a9be465d2c6561be9a",
+  ".coach/bin/guard.py": "ef96bea8d704bedfb491fe1a755b09dad5740ae1d34155a9be465d2c6561be9a",
+  ".coach/bin/fetch.py": "ef96bea8d704bedfb491fe1a755b09dad5740ae1d34155a9be465d2c6561be9a",
+  "CLAUDE.md": "27e37d2a9dde873d2a9d34f6ed75a9366f876b7874cd98cbcbf8f04e622fe4b0"
+ }
+}

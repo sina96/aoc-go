@@ -1,0 +1,40 @@
+# aoc-coach:start (managed by aoc-harness-base)
+# Puzzle inputs and text stay private (AoC asks people not to redistribute them).
+inputs/
+scratch/
+.coach/state.json
+.coach/profile.md
+.coach/reports/
+.coach/.last-fetch
+.coach/*.tmp
+.coach/bin/__pycache__/
+*.coach-bak
+.claude/settings.local.json
+.coach/journal/
+notes/
+.coach/docs/
+.coach/pack/
+.coach/lib/
+.coach/.engine
+.pi/git/
+# aoc-coach:end
+
+# Generated day reports can include example traces.
+/[0-9][0-9][0-9][0-9]/day*/reports/
+
+# Go binaries, test executables, coverage, and profiles.
+/bin/
+/dist/
+*.exe
+*.test
+*.out
+*.prof
+*.pprof
+coverage.html
+
+# Local Go workspaces.
+/go.work
+/go.work.sum
+
+# macOS metadata.
+.DS_Store

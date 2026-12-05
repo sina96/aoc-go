@@ -1,0 +1,17 @@
+{
+  "protect_always": [
+    ".coach/state.json",
+    ".coach/policy.json",
+    ".coach/bin/**",
+    ".coach/manifest.json"
+  ],
+  "solution_globs": [
+    "[0-9][0-9][0-9][0-9]/day*/**/*.go"
+  ],
+  "test_globs": [
+    "**/*_test.go"
+  ],
+  "user_only": [
+    "coach\\.py[\\\"']?\\s+(mode|set)\\b"
+  ]
+}
